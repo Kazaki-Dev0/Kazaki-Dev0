@@ -4,8 +4,7 @@
 
 # Hi 👋, I'm Kaique Sasaki de Campos
 
-**Técnico em Desenvolvimento de Sistemas** · **Web & Mobile Dev** · **Brazil**  
-Focado em aplicações Web e Mobile, com base em **C# / .NET**, **TypeScript/JavaScript**, **React/Vue** e **Flutter** — e experiência em competições como **SPSKILLS** e **Coder Challenge** (3º lugar, DSIN).
+**Técnico em Desenvolvimento de Sistemas** · **Web & Mobile Dev** · **Brazil** 
 
 <p align="left">
   <a href="https://www.linkedin.com/in/kaique-sasaki-dev" target="_blank" rel="noreferrer" title="LinkedIn — linkedin.com/in/kaique-sasaki-dev">
@@ -56,12 +55,6 @@ Focado em aplicações Web e Mobile, com base em **C# / .NET**, **TypeScript/Jav
 
 ---
 
-## 🏅 Badges & Certificações
-<p align="left">
-  <a href="https://www.netacad.com" target="_blank" rel="noreferrer" title="Sensibilização para a Segurança Digital — Cisco Networking Academy (Set/2026)">
-    <img src="./assets/cisco-digital-safety-badge.png" height="110" alt="Cisco Badge - Sensibilização para a Segurança Digital" />
-  </a>
-</p>
 
 ---
 
