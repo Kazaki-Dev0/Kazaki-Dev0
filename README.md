@@ -1,101 +1,95 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&color=gradient" alt="Header banner" />
 </div>
 
-###
+# Hi 👋, I'm Kaique Sasaki de Campos
 
-<h2 align="left">Hi 👋! My name is Kaique and I'm a Front-End Dev, from Brazil</h2>
+**Técnico em Desenvolvimento de Sistemas** · **Web & Mobile Dev** · **Brazil**  
+Focado em aplicações Web e Mobile, com base em **C# / .NET**, **TypeScript/JavaScript**, **React/Vue** e **Flutter** — e experiência em competições como **SPSKILLS** e **Coder Challenge** (3º lugar, DSIN).
 
-###
+<p align="left">
+  <a href="https://www.linkedin.com/in/kaique-sasaki-dev" target="_blank" rel="noreferrer" title="LinkedIn — linkedin.com/in/kaique-sasaki-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Kazaki-Dev0" target="_blank" rel="noreferrer" title="GitHub — github.com/Kazaki-Dev0">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:kaiquesasaki@gmail.com" title="E-mail — kaiquesasaki@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-kaiquesasaki%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://wa.me/5514991407920" target="_blank" rel="noreferrer" title="WhatsApp — +55 14 99140-7920">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B55%2014%2099140--7920-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="https://www.instagram.com/kazaki.sasaki/?ref=badge" target="_blank" rel="noreferrer" title="Instagram — @kazaki.sasaki">
+    <img src="https://img.shields.io/badge/Instagram-%40kazaki.sasaki-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://discord.com" target="_blank" rel="noreferrer" title="Discord — usuário: kazaki0">
+    <img src="https://img.shields.io/badge/Discord-kazaki0-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+### Linguagens
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,ts,js,py,dart,cpp,lua,html,css" alt="Languages" />
+</p>
+
+### Frameworks & Bibliotecas
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vue,dotnet,flutter" alt="Frameworks and libraries" />
+</p>
+
+### Backend, Bancos & Cloud
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,azure,firebase" alt="Backend, databases and cloud" />
+</p>
+<sub>*Também utilizo **SQL Server** e **.NET MAUI** em projetos acadêmicos/técnicos.*</sub>
+
+### Ferramentas, Versionamento & Design
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,figma" alt="Tools and design" />
+</p>
+<sub>*Extras: NuGet, GIMP e Canva.*</sub>
+
+---
+
+## 🏅 Badges & Certificações
+<p align="left">
+  <a href="https://www.netacad.com" target="_blank" rel="noreferrer" title="Sensibilização para a Segurança Digital — Cisco Networking Academy (Set/2026)">
+    <img src="./assets/cisco-digital-safety-badge.png" height="110" alt="Cisco Badge - Sensibilização para a Segurança Digital" />
+  </a>
+</p>
+
+---
+
+## 🏆 Destaques & Formação
+- **SENAI (Marília/SP):** Técnico em Desenvolvimento de Sistemas (2025–2026) — 100% de frequência nos 4 semestres.
+- **UNIMAR:** Bacharelado em Ciência da Computação (previsto 2027–2031).
+- **Competições:** Representante de Marília/SP na **SPSKILLS 2026** (Mobile) e **3º lugar no Coder Challenge 2026 (DSIN)**.
+
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Kazaki-Dev0&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="300" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=Kazaki-Dev0&locale=en&mode=daily&theme=dracula&border_radius=5" alt="GitHub Streak" />
 </div>
-
-###
-
+<br/>
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazaki-Dev0&theme=github-dark" height="400" widith="auto alt="activity-graph graph"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazaki-Dev0&theme=github-dark" alt="GitHub Activity Graph" />
 </div>
-
-###
-
-<div align="center">
-  <img height="200" src="https://media1.tenor.com/m/kYVsJQZwUFcAAAAC/dan-da-dan-dandadan.gif"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-</div>
-
-###
-
-<p align="left">I have experience in:</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="30" alt="gimp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="30" alt="lua logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
-</div>
-
-###
-
-<p align="left">I am studying:</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuget/nuget-original.svg" height="40" alt="nuget logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dot-net logo"  />
-</div>
-
-###
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kazaki-Dev0/Kazaki-Dev0/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kazaki-Dev0/Kazaki-Dev0/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Kazaki-Dev0/Kazaki-Dev0/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/Kazaki-Dev0/Kazaki-Dev0/output/pacman-contribution-graph.svg" alt="Pacman contribution graph" />
 </picture>
 
-###
-
 <div align="center">
-  <img src="https://count.getloli.com/@:Kazaki-Dev0?theme=minecraft&padding=7&scale=1&align=top&pixelated=1&darkmode=auto"  />
-</div>
-
-###
+  <img src="https://media1.tenor.com/m/kYVsJQZwUFcAAAAC/dan-da-dan-dandadan.gif" height="160" alt="Dan Da Dan GIF" />
+  <br/><br/>
+  <img src="
